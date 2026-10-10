@@ -1,4 +1,7 @@
 Title: ZeroVer is a (realistic) SemVer parody
+Category: TIL
+Template: til_article
+Tags: Engineering Culture
 Date: 2026-05-09
 
 Software whose author has big ideas they want to implement before committing to

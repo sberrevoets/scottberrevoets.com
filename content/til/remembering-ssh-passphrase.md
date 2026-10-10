@@ -1,4 +1,7 @@
 Title: macOS can remember SSH passphrases
+Category: TIL
+Template: til_article
+Tags: Developer Experience
 Date: 2026-03-02
 
 Having to type out my password every time in SSH into a machine got a little

@@ -1,4 +1,7 @@
 Title: Claude can load files "lazily" or "greedily"
+Category: TIL
+Template: til_article
+Tags: Developer Experience
 Date: 2026-03-20
 
 Typically, markdown files can referenced other files by _linking_ to them: `[My

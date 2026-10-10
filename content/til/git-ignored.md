@@ -1,4 +1,7 @@
 Title: git can tell you ignored files, and why
+Category: TIL
+Template: til_article
+Tags: Debugging, Developer Experience
 Date: 2026-02-10
 
 Today I created a new file at `./Resources/Environment.xcconfig`, but git didn't

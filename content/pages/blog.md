@@ -9,6 +9,6 @@ long-lived systems: migrations, architecture, testing culture, technical debt,
 and how teams scale software over time. The posts below give a good sense of
 the problems and decisions I keep coming back to.
 
-For smaller tidbits, check out [TIL]({filename}til.md).
+For smaller tidbits, check out [TIL]({category}til).
 
 <small class="blog-note">All blog posts were written without the assistance of AI.</small>

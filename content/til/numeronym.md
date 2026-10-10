@@ -1,4 +1,6 @@
 Title: There is a term for words like i18n and a11y
+Category: TIL
+Template: til_article
 Date: 2026-01-27
 
 They're called **numeronyms** and they're common terms in tech to refer to long

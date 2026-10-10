@@ -1,4 +1,7 @@
 Title: Objective-C enums can be string-backed... sort of
+Category: TIL
+Template: til_article
+Tags: Debugging
 Date: 2026-04-24
 
 While looking at `AVAudioSessionErrorCode` in Xcode, I noticed something

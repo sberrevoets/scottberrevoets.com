@@ -21,7 +21,9 @@
     <nav class="section-nav" aria-label="Writing sections">
         <span>Posts</span>
         &bull;
-        <a href="{{ SITEURL }}/til">TIL</a>
+        {% for cat, posts in categories if cat.slug == "til" %}
+        <a href="{{ SITEURL }}/{{ cat.url }}">TIL</a>
+        {% endfor %}
     </nav>
 
     <section class="featured-section">

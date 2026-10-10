@@ -1,4 +1,7 @@
 Title: Liquid Glass can be gradually rolled out
+Category: TIL
+Template: til_article
+Tags: Technology Adoption, Testing
 Date: 2026-07-10
 
 By default, Liquid Glass is enabled for apps that are built with Xcode 26. For

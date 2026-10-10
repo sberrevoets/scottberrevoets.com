@@ -1,4 +1,7 @@
 Title: UIApplicationMain can choose an app delegate at runtime
+Category: TIL
+Template: til_article
+Tags: Architecture, Testing
 Date: 2026-09-17
 
 `@UIApplicationMain` was deprecated a while back and replaced with `@main`.
