@@ -19,6 +19,14 @@ Because I always forget.
 - Edit content, then run `$ pelican content` from the root
 - To preview: `$ pelican --listen` (with `-r` for continuous regeneration)
 
+## Categories and TIL URLs
+
+Category and tag archives use Pelican's default URLs, except for TIL. The
+`til_urls` plugin preserves its existing category listing at `/til.html` and
+entry URLs at `/til/{slug}/`, with Markdown exports at `/til/{slug}.md`.
+Pelican generates these pages directly, without redirects or duplicate copies.
+Their `Template` metadata preserves the TIL article layout.
+
 ## Contributing
 
 Found a mistake, typo, or formatting error? Contributions are welcome! 
