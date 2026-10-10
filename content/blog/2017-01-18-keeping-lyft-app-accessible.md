@@ -1,4 +1,6 @@
 Title: Keeping the Lyft iOS App Accessible
+Category: iOS Development
+Tags: Engineering Culture
 Date: 2017-01-18
 Description: Explanation on some strategies in how Lyft keeps its iOS app accessible
 

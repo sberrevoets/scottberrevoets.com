@@ -1,4 +1,6 @@
 Title: Xcode & Objective-C Oddities
+Category: iOS Development
+Tags: Debugging, Developer Experience
 Date: 2014-08-10
 Description: Some fun things about working with Xcode and Objective-C
 

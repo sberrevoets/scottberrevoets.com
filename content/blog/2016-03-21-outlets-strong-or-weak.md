@@ -1,4 +1,5 @@
 Title: Outlets: strong! or weak?
+Category: iOS Development
 Date: 2016-03-21
 Description: A quick overview of some best practices when creating IBOutlets
 

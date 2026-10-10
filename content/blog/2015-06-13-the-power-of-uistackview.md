@@ -1,4 +1,6 @@
 Title: The power of UIStackView
+Category: iOS Development
+Tags: Developer Experience
 Date: 2015-06-13
 Description: Showing off some of the power that UIStackView, new in iOS 9, brings
 

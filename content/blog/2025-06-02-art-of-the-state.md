@@ -1,4 +1,6 @@
 Title: Art of the state
+Category: Architecture & Infrastructure
+Tags: Architecture, Testing
 Date: 2025-06-02
 Description: Best practices in defining better state and data models
 

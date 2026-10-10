@@ -1,4 +1,6 @@
 Title: How GitHub handles Git LFS
+Category: Developer Tools
+Tags: Testing, Developer Experience
 Date: 2026-07-01
 Description: Notes from looking at Git LFS for snapshot test artifacts and learning how GitHub stores, bills, downloads, and removes LFS objects.
 

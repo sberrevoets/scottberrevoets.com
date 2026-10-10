@@ -1,4 +1,6 @@
 Title: Review your own AI-generated code
+Category: Engineering Culture
+Tags: Developer Experience, Engineering Culture
 Date: 2026-03-20
 Description: Code review was designed for a world where humans wrote all the code. In a world where agents do, the value of peer review shifts from code to plans and specs.
 CardDescription: Why AI changes code review, shifting focus to plans and specs

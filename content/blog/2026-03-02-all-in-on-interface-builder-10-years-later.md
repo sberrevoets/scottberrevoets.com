@@ -1,4 +1,6 @@
 Title: All in on Interface Builder: 10 years later
+Category: Engineering Culture
+Tags: Technology Adoption, Technical Debt
 Date: 2026-03-02
 Description: Lessons from a contrarian technology bet that eventually expired
 

@@ -1,4 +1,6 @@
 Title: iOS Architecture at Lyft
+Category: Architecture & Infrastructure
+Tags: Architecture, Platform Engineering
 Date: 2021-10-14
 Description: Discussion on the different architectural components of Lyft's iOS apps
 

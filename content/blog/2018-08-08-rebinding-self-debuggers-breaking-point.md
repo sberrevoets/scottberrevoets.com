@@ -1,4 +1,6 @@
 Title: Re-binding self: the debugger's break(ing) point
+Category: iOS Development
+Tags: Debugging, Developer Experience
 Date: 2018-08-08
 Description: Explanation of how nice syntax for re-binding self breaks the debugger
 

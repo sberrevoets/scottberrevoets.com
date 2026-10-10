@@ -1,4 +1,6 @@
 Title: The foundations of a mobile platform
+Category: Architecture & Infrastructure
+Tags: Platform Engineering, Architecture, Developer Experience
 Date: 2026-08-11
 Description: Why mobile platform foundations matter for engineering velocity, reliability, observability, and distribution
 CardDescription: How strong mobile platform foundations help product teams build and ship

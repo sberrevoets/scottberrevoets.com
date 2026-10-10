@@ -1,4 +1,6 @@
 Title: @objc class prefixes fixed in Xcode 7 beta 4
+Category: iOS Development
+Tags: Debugging
 Date: 2015-07-23
 Description: A follow-up on using @objc to rename classes in Objective-C from Swift
 

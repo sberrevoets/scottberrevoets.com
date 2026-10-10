@@ -1,4 +1,6 @@
 Title: Flywheel of tech debt
+Category: Architecture & Infrastructure
+Tags: Technical Debt, Architecture, Platform Engineering
 Date: 2025-07-02
 Description: Explanation of why tech debt in infrastructure is much more risky than further downstream
 CardDescription: Why tech debt in shared infrastructure compounds faster than expected

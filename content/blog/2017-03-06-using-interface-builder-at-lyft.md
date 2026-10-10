@@ -1,4 +1,6 @@
 Title: Using Interface Builder at Lyft
+Category: iOS Development
+Tags: Developer Experience, Technology Adoption
 Date: 2017-03-06
 Description: An overview of how we use Interface Builder to build the Lyft app
 

@@ -1,4 +1,6 @@
 Title: Silencing NSLog
+Category: iOS Development
+Tags: Debugging, Developer Experience
 Date: 2016-08-01
 Description: Details a way to clean up a noisy Xcode console
 

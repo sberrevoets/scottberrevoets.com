@@ -1,4 +1,6 @@
 Title: Incremental complexity in iOS development
+Category: Engineering Culture
+Tags: Platform Engineering, Developer Experience, Engineering Culture
 Date: 2025-02-03
 Description: A suggestion for redefining what it means to be a senior iOS developer
 

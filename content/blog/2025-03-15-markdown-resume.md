@@ -1,4 +1,6 @@
 Title: Composing a resume in markdown
+Category: Developer Tools
+Tags: Developer Experience
 Date: 2025-03-15
 Description: Building a resume in markdown for improved maintainability and portability
 

@@ -1,4 +1,6 @@
 Title: Third-party libraries are no party at all
+Category: Architecture & Infrastructure
+Tags: Technology Adoption, Technical Debt
 Date: 2022-07-15
 Description: Details on how we evaluate whether to add new third-party libraries
 _What better way to end the week than with a hot take?_

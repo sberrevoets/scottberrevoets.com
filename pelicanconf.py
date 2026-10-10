@@ -42,8 +42,6 @@ EXTRA_PATH_METADATA = {
     "extra/llms.txt": {"path": "llms.txt"},
 }
 
-USE_FOLDER_AS_CATEGORY = True
-
 ARTICLE_URL = "{date:%Y}/{date:%m}/{date:%d}/{slug}/"
 ARTICLE_SAVE_AS = "{date:%Y}/{date:%m}/{date:%d}/{slug}/index.html"
 
@@ -54,13 +52,6 @@ PAGE_SAVE_AS = "{slug}.html"
 DISPLAY_PAGES_ON_MENU = False
 DISPLAY_CATEGORIES_ON_MENU = False
 WITH_FUTURE_DATES = True
-
-# Pagination
-DEFAULT_PAGINATION = 5
-PAGINATION_PATTERNS = (
-    (1, "{base_name}/", "{base_name}/index.html"),
-    (2, "{base_name}/page/{number}/", "{base_name}/page/{number}/index.html"),
-)
 
 # The homepage is generated from content/pages/home.md
 DIRECT_TEMPLATES = []
@@ -73,10 +64,8 @@ MENUITEMS = [
 # Disable parsing HTML files
 READERS = {"html": None}
 
-# Disable authors, categories, and tags
+# Disable author pages; category and tag archives use Pelican's defaults
 AUTHOR_SAVE_AS = False
-CATEGORY_SAVE_AS = False
-TAG_SAVE_AS = False
 
 # Locale settings
 DEFAULT_LANG = "en"

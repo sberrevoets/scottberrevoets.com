@@ -1,4 +1,6 @@
 Title: UIMenuController and the responder chain
+Category: iOS Development
+Tags: Debugging
 Date: 2014-09-15
 Description: Explaining unexpected behavior when using the responder chain and UIMenuController
 

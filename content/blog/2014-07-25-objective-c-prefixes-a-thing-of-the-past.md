@@ -1,4 +1,6 @@
 Title: Objective-C prefixes: a thing of the past?
+Category: iOS Development
+Tags: Technology Adoption
 Date: 2014-07-25
 Description: Some insights about whether Objective-C prefixes are still necessary
 

@@ -1,4 +1,6 @@
 Title: Managing code deprecations on iOS
+Category: Architecture & Infrastructure
+Tags: Technical Debt, Platform Engineering
 Date: 2025-08-20
 Description: Explanation of the problems with internal and external code deprecations
 

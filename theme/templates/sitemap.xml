@@ -20,4 +20,14 @@
 {% endif %}
   </url>
 {% endfor %}
+{% for category, posts in categories %}
+  <url>
+    <loc>{{ SITEURL }}/{{ category.url }}</loc>
+  </url>
+{% endfor %}
+{% for tag, posts in tags %}
+  <url>
+    <loc>{{ SITEURL }}/{{ tag.url }}</loc>
+  </url>
+{% endfor %}
 </urlset>

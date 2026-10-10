@@ -11,6 +11,10 @@
             {% else %}
                 {% set page_title = page.title ~ " - " ~ SITENAME %}
             {% endif %}
+        {% elif category %}
+            {% set page_title = category.name ~ " - " ~ SITENAME %}
+        {% elif tag %}
+            {% set page_title = tag.name ~ " - " ~ SITENAME %}
         {% endif %}
 
         {% set meta_description = SITE_DESCRIPTION %}

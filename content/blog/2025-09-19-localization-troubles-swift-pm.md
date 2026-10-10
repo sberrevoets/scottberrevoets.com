@@ -1,4 +1,6 @@
 Title: Localization troubles with Swift PM
+Category: iOS Development
+Tags: Debugging
 Date: 2025-09-19
 Description: An overview of how localizing works when an app is modularized with Swift PM
 

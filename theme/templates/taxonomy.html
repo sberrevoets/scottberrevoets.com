@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ taxonomy.name }} - {{ SITENAME }}{% endblock %}
+{% block content %}
+<div class="page-content">
+    <nav class="section-nav" aria-label="Writing sections">
+        <a href="{{ SITEURL }}/blog.html">All posts</a>
+        &bull;
+        <span>{{ taxonomy.name|escape }}</span>
+    </nav>
+    <h1>{{ taxonomy.name|escape }}</h1>
+    <div class="articles-list">
+        {% for post in dates %}
+        <article class="archive-item">
+            <div class="archive-date">
+                <time datetime="{{ post.date.isoformat() }}">{{ post.date.strftime("%b %d, %Y") }}</time>
+            </div>
+            <div class="archive-content">
+                <h3 class="archive-title">
+                    <a href="{{ SITEURL }}/{{ post.url }}">{{ post.title }}</a>
+                </h3>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

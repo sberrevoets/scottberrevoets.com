@@ -1,4 +1,6 @@
 Title: Looking up words in a dictionary with Neovim
+Category: Developer Tools
+Tags: Developer Experience
 Date: 2024-12-08
 Description: Configuring Neovim to enable a quick dictionary lookup for words under the cursor
 

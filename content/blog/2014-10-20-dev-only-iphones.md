@@ -1,4 +1,6 @@
 Title: Dev-only iPhones
+Category: iOS Development
+Tags: Testing, Developer Experience
 Date: 2014-10-20
 Description: Some ideas around iPhones that are for development purposes only
 

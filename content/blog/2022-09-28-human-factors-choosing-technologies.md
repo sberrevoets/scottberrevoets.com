@@ -1,4 +1,6 @@
 Title: Human factors in choosing technologies
+Category: Engineering Culture
+Tags: Technology Adoption, Engineering Culture
 Date: 2022-09-28
 Description: Discussion on what human factors to consider when choosing to adopt a new technology
 CardDescription: Why adoption/onboarding risk and team fit matter as much as technical merit

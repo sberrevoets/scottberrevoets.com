@@ -1,4 +1,6 @@
 Title: Migration strategies in large codebases
+Category: Architecture & Infrastructure
+Tags: Technical Debt, Engineering Culture
 Date: 2022-11-15
 Description: Strategies we employ in completing migrations in our mobile codebases
 CardDescription: How to move a large codebase forward without stopping feature development

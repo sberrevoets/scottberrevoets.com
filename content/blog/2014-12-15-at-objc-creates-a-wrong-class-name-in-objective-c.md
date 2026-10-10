@@ -1,4 +1,6 @@
 Title: @objc creates a wrong class name in Objective-C
+Category: iOS Development
+Tags: Debugging
 Date: 2014-12-15
 Description: There are some unexpected compiler issues when using @objc to rename a class in Xcode 6.1
 

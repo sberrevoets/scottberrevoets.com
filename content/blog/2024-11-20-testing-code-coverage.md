@@ -1,4 +1,6 @@
 Title: Shifting the testing culture: Code coverage
+Category: Architecture & Infrastructure
+Tags: Testing, Developer Experience, Engineering Culture
 Date: 2024-11-20
 Description: How we collect, track, and use code coverage data to improve our testing culture
 
