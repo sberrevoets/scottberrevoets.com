@@ -27,6 +27,10 @@ entry URLs at `/til/{slug}/`, with Markdown exports at `/til/{slug}.md`.
 Pelican generates these pages directly, without redirects or duplicate copies.
 The shared article template uses the category to preserve the TIL layout.
 
+Publishing also retains `/feeds/blog.atom.xml` and `/feeds/blog.rss.xml` for
+Blog-only subscriptions. The `blog_feeds` plugin combines posts across topic
+categories and excludes TIL entries. The main and TIL feeds keep their URLs.
+
 ## Contributing
 
 Found a mistake, typo, or formatting error? Contributions are welcome! 

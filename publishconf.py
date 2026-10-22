@@ -28,6 +28,10 @@ FEED_ALL_RSS = "feeds/all.rss.xml"
 CATEGORY_FEED_ATOM = "feeds/{slug}.atom.xml"
 CATEGORY_FEED_RSS = "feeds/{slug}.rss.xml"
 
+# Preserve the original Blog-only subscriptions across topic categories
+BLOG_FEED_ATOM = "feeds/blog.atom.xml"
+BLOG_FEED_RSS = "feeds/blog.rss.xml"
+
 TEMPLATE_PAGES = {
     "sitemap.xml": "sitemap.xml",
     "llms-full.txt": "llms-full.txt",
