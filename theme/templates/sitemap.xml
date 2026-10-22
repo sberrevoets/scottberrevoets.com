@@ -3,6 +3,9 @@
   <url>
     <loc>{{ SITEURL }}/</loc>
   </url>
+  <url>
+    <loc>{{ SITEURL }}/blog.html</loc>
+  </url>
 {% for page in pages %}
 {% if page.url %}
   <url>

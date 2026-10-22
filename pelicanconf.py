@@ -53,8 +53,8 @@ DISPLAY_PAGES_ON_MENU = False
 DISPLAY_CATEGORIES_ON_MENU = False
 WITH_FUTURE_DATES = True
 
-# The homepage is generated from content/pages/home.md
-DIRECT_TEMPLATES = []
+# Blog is generated directly; the homepage comes from content/pages/home.md
+DIRECT_TEMPLATES = ["blog"]
 MENUITEMS = [
     ("Home", ""),
     ("About", "about.html"),

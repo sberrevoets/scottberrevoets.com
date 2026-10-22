@@ -2,7 +2,7 @@
 <html lang="{{ DEFAULT_LANG }}">
 <head>
         {% block head %}
-        {% set page_title = SITENAME %}
+        {% set page_title = page_title|default(SITENAME) %}
         {% if article %}
             {% set page_title = article.title ~ " - " ~ SITENAME %}
         {% elif page %}
@@ -17,7 +17,7 @@
             {% set page_title = tag.name ~ " - " ~ SITENAME %}
         {% endif %}
 
-        {% set meta_description = SITE_DESCRIPTION %}
+        {% set meta_description = meta_description|default(SITE_DESCRIPTION) %}
         {% if article %}
             {% set article_blurb = article.description or article.summary %}
             {% if article_blurb %}

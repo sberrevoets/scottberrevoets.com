@@ -1,4 +1,6 @@
 {% extends "base.html" %}
+{% set page_title = "Blog - " ~ SITENAME %}
+{% set meta_description = "Posts about long-lived software systems, including architecture, migrations, testing culture, technical debt, and engineering judgment." %}
 {% macro render_featured_post(post, siteurl) -%}
     {% set post_blurb = post.carddescription or post.description or post.summary %}
     {% set post_blurb_text = post_blurb|replace('<p>', '')|replace('</p>', '')|replace('\n', ' ')|trim %}
@@ -13,7 +15,7 @@
         </a>
     </article>
 {%- endmacro %}
-{% block title %}{{ page.title }} - {{ SITENAME }}{% endblock %}
+{% block title %}{{ page_title }}{% endblock %}
 {% block content %}
 
 <div class="page-content">
