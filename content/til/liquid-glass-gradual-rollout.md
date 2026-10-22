@@ -1,6 +1,5 @@
 Title: Liquid Glass can be gradually rolled out
 Category: TIL
-Template: til_article
 Tags: Technology Adoption, Testing
 Date: 2026-07-10
 

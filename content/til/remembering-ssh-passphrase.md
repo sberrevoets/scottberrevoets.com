@@ -1,6 +1,5 @@
 Title: macOS can remember SSH passphrases
 Category: TIL
-Template: til_article
 Tags: Developer Experience
 Date: 2026-03-02
 

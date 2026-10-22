@@ -25,7 +25,7 @@ Category and tag archives use Pelican's default URLs, except for TIL. The
 `til_urls` plugin preserves its existing category listing at `/til.html` and
 entry URLs at `/til/{slug}/`, with Markdown exports at `/til/{slug}.md`.
 Pelican generates these pages directly, without redirects or duplicate copies.
-Their `Template` metadata preserves the TIL article layout.
+The shared article template uses the category to preserve the TIL layout.
 
 ## Contributing
 

@@ -1,6 +1,5 @@
 Title: Swift's Optional has a take() function
 Category: TIL
-Template: til_article
 Slug: optional-has-a-take-function
 Date: 2026-04-05
 
