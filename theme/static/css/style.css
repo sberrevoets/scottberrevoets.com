@@ -596,6 +596,52 @@ img {
     height: auto;
 }
 
+/*** Collapsible code blocks ***/
+.code-block {
+    margin: 1.25em 0;
+    border: 1px solid #505360;
+    border-radius: 6px;
+    background: #343642;
+    color: #e3e4e8;
+    min-width: 0;
+}
+.code-block > summary {
+    display: flex;
+    align-items: center;
+    height: 10px;
+    box-sizing: content-box;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 5px;
+    background: #2c2e38;
+    cursor: pointer;
+    list-style: none;
+    font: 700 15px/1.5 'SFMono-Regular', 'SF Mono', Menlo, monospace;
+    text-transform: lowercase;
+}
+.code-block > summary > span:last-child { color: var(--text-color); }
+.code-block > summary::-webkit-details-marker { display: none; }
+.code-block > summary:hover { background: #383b48; }
+.code-block > summary:focus-visible { outline: 2px solid var(--link-color); outline-offset: 3px; }
+.code-block[open] > summary { border-bottom: 1px solid #505360; border-radius: 5px 5px 0 0; }
+.code-block-arrow {
+    flex: none;
+    width: 6px;
+    height: 6px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(-45deg);
+}
+.code-block[open] .code-block-arrow { transform: translateY(-2px) rotate(45deg); }
+.code-block > .highlight { margin: 0; border-radius: 0 0 5px 5px; }
+.code-block > pre {
+    margin: 0;
+    padding: 1em 10px;
+    color: #c1c2c3;
+    overflow-x: auto;
+    line-height: 1.3em;
+}
+
 /*** Writing archive ***/
 :root {
     --metadata-color: #647078;

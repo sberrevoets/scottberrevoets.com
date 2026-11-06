@@ -25,6 +25,11 @@ The Blog archive combines posts and TIL entries in chronological order, grouped
 by year. Each entry shows its date and title, with a small TIL badge following
 the title of each TIL entry.
 
+## Code blocks
+
+Code blocks are always collapsible and start expanded. Their headers show the
+language specified in the Markdown fence. Plain-text blocks show only the arrow.
+
 ## Categories and TIL URLs
 
 Category and tag archives use Pelican's default URLs, except for TIL. The

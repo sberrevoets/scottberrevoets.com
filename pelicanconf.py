@@ -88,6 +88,7 @@ PLUGINS = [
     "til_urls",
     "markdown_output",
     "blog_feeds",
+    "code_blocks",
 ]
 READTIME_WPM = 200
 
