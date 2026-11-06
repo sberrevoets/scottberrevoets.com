@@ -18,16 +18,8 @@
 {% block title %}{{ page_title }}{% endblock %}
 {% block content %}
 
-<div class="page-content">
+<div class="page-content writing-page">
     {% set blog_posts = dates|rejectattr("category.slug", "equalto", "til")|list %}
-    <nav class="section-nav" aria-label="Writing sections">
-        <span>Posts</span>
-        &bull;
-        {% for cat, posts in categories if cat.slug == "til" %}
-        <a href="{{ SITEURL }}/{{ cat.url }}">TIL</a>
-        {% endfor %}
-    </nav>
-
     <section class="featured-section">
         <h2>Recommended Posts</h2>
         <div class="card-grid featured-list">
@@ -42,8 +34,8 @@
         </div>
     </section>
 
-    {% for post in blog_posts %}
-        {% if loop.index == 1 or post.date.year != blog_posts[loop.index0 - 1].date.year %}
+    {% for post in dates %}
+        {% if loop.index == 1 or post.date.year != dates[loop.index0 - 1].date.year %}
             {% if loop.index != 1 %}
                 </div>
             </div>
@@ -52,27 +44,20 @@
                 <h2 class="year-header">{{ post.date.year }}</h2>
                 <div class="articles-list">
         {% endif %}
-        <article class="archive-item">
-            <div class="archive-date">
-                <time datetime="{{ post.date.isoformat() }}">
-                    {{ post.date.strftime("%b %d") }}
-                </time>
-            </div>
-            <div class="archive-content">
-                {% set post_blurb = post.description or post.summary %}
-                <h3 class="archive-title">
-                    <a href="{{ SITEURL }}/{{ post.url }}"{% if post_blurb %} title="{{ post_blurb|striptags|escape }}"{% endif %}>
-                        {{ post.title }}
-                    </a>
-                </h3>
-            </div>
+        <article class="writing-row">
+            <time class="row-date" datetime="{{ post.date.isoformat() }}">{{ post.date.strftime("%b %d") }}</time>
+            {% set post_blurb = post.description or post.summary %}
+            <h3 class="archive-title">
+                <a href="{{ SITEURL }}/{{ post.url }}"{% if post_blurb %} title="{{ post_blurb|striptags|escape }}"{% endif %}>{{ post.title }}</a>
+                {% if post.category.slug == "til" %}<abbr class="til-badge" title="Today I learned">TIL</abbr>{% endif %}
+            </h3>
         </article>
     {% endfor %}
-    {% if blog_posts %}
+    {% if dates %}
         </div>
     </div>
     {% endif %}
 
-    <p class="blog-meta">All posts were written without AI assistance.</p>
+    <p class="blog-meta">Blog posts were written without AI assistance.</p>
 </div>
 {% endblock %}

@@ -453,51 +453,6 @@ p.headline {
     font-weight: normal;
 }
 
-/*** TIL ***/
-
-.til-header {
-    font-family: monospace;
-    font-size: 2rem;
-    font-weight: 300;
-    color: var(--subtitle-color);
-    margin-bottom: 2rem;
-    padding-bottom: 1rem;
-    border-bottom: 2px solid var(--accent-color);
-}
-
-.til-highlight {
-    font-weight: 700;
-    color: var(--accent-color);
-}
-
-.til-item {
-    margin-bottom: 1rem;
-}
-
-.til-date {
-    display: block;
-    font-family: monospace;
-    font-size: 0.8rem;
-    color: var(--subtitle-color);
-    margin-bottom: 0.1rem;
-}
-
-.til-title {
-    margin: 0;
-    font-size: 1.3rem;
-    line-height: 1.3rem;
-    font-weight: 400;
-}
-
-.til-title a {
-    color: var(--text-color);
-    text-decoration: none;
-}
-
-.til-title a:hover {
-    color: var(--link-color);
-}
-
 .til-article-date {
     display: block;
     font-family: monospace;
@@ -639,4 +594,75 @@ blockquote {
 img {
     max-width: 100%;
     height: auto;
+}
+
+/*** Writing archive ***/
+:root {
+    --metadata-color: #647078;
+    --til-accent: #70558a;
+    --til-surface: #f0ebf4;
+    --til-border: #d9cee3;
+}
+
+.writing-page { padding-top: 17px !important; }
+.writing-page .featured-section { margin-bottom: 31px; }
+.writing-page .featured-section > h2 { font-size: 1.2rem; margin-top: 13px; }
+.writing-page .year-section { margin-bottom: 27px; }
+.writing-page .year-header { margin: 23px 0 10px; font-size: 1.18rem; }
+.writing-row {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    align-items: baseline;
+    gap: 13px;
+    padding: 7px 0;
+}
+.row-date {
+    font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+    white-space: nowrap;
+    color: var(--metadata-color);
+}
+.writing-row .archive-title {
+    min-width: 0;
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.42;
+    font-weight: 400;
+}
+.writing-row .archive-title a { display: inline; word-wrap: normal; hyphens: none; }
+.writing-row .archive-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.til-badge {
+    display: inline-block;
+    position: relative;
+    top: -1px;
+    margin-left: 6px;
+    padding: 2px 7px;
+    border: 1px solid var(--til-border);
+    border-radius: 999px;
+    background: var(--til-surface);
+    color: var(--til-accent);
+    font: 600 11px/1.4 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    letter-spacing: .04em;
+    text-decoration: none;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --metadata-color: #a6b0b5;
+        --til-accent: #c8acdf;
+        --til-surface: #302936;
+        --til-border: #55445f;
+    }
+}
+@media (max-width: 760px) {
+    .writing-page { padding: 10px !important; }
+    .writing-row { grid-template-columns: 48px minmax(0, 1fr); gap: 2px 10px; padding: 9px 0; }
+    .writing-row .archive-title { font-size: 16px; }
+}
+@media (max-width: 500px) {
+    .writing-page .featured-card { padding: .85rem 1rem; }
+    .writing-page .featured-title { min-height: 0; -webkit-line-clamp: unset; }
+    .writing-page .featured-blurb { min-height: 0; }
 }

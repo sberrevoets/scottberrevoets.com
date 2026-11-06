@@ -19,6 +19,12 @@ Because I always forget.
 - Edit content, then run `$ pelican content` from the root
 - To preview: `$ pelican --listen` (with `-r` for continuous regeneration)
 
+## Blog archive
+
+The Blog archive combines posts and TIL entries in chronological order, grouped
+by year. Each entry shows its date and title, with a small TIL badge following
+the title of each TIL entry.
+
 ## Categories and TIL URLs
 
 Category and tag archives use Pelican's default URLs, except for TIL. The
