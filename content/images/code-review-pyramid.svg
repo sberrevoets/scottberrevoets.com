@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340" role="img" aria-labelledby="title description">
+  <title id="title">The code review pyramid</title>
+  <desc id="description">Four stacked levels, from bottom to top: Foundations, CI and automation, AI review, and Code shape.</desc>
+  <style>
+    :root { color-scheme: light dark; }
+    .tier { stroke: #aaa69e; stroke-width: 1; }
+    .foundation { fill: #eeece7; }
+    .automation { fill: #e7e5df; }
+    .ai { fill: #dfddd7; }
+    .shape { fill: #d7d5cf; }
+    text { fill: #393833; font: 500 18px system-ui, -apple-system, sans-serif; text-anchor: middle; dominant-baseline: middle; }
+    @media (prefers-color-scheme: dark) {
+      .tier { stroke: #686761; }
+      .foundation { fill: #33332f; }
+      .automation { fill: #393935; }
+      .ai { fill: #40403b; }
+      .shape { fill: #474741; }
+      text { fill: #e6e3dc; }
+    }
+  </style>
+  <path class="tier shape" d="M280 18 L369 128 H191 Z" />
+  <path class="tier ai" d="M186 135 H374 L417 188 H143 Z" />
+  <path class="tier automation" d="M138 195 H422 L465 248 H95 Z" />
+  <path class="tier foundation" d="M90 255 H470 L520 315 H40 Z" />
+  <text x="280" y="91"><tspan x="280" dy="-11">Code</tspan><tspan x="280" dy="22">shape</tspan></text>
+  <text x="280" y="163">AI review</text>
+  <text x="280" y="222">CI &amp; automation</text>
+  <text x="280" y="285">Foundations</text>
+</svg>
