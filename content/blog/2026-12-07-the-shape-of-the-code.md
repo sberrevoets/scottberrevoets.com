@@ -124,11 +124,10 @@ automatically comfortable with the change.
 
 ### Code review pyramid
 
-!!!note
-    Code reviewing this way does require automation and engineering
-    foundations in place to ensure code validity: CI, linters, agentic review +
-    guidance, and solid architecture do much of the heavy lifting to ensure
-    correctness.
+Code reviewing this way does require automation and engineering
+foundations in place to ensure code validity: CI, linters, agentic review +
+guidance, and solid architecture do much of the heavy lifting to ensure
+correctness.
 
 This brings a pyramid-shaped approach to code reviews, similar to the testing
 pyramid, aimed at maintaining high code quality with less human review time.
