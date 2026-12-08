@@ -1,5 +1,6 @@
 Title: The shape of the code
 Date: 2026-12-07
+Category: Architecture & Infrastructure
 Description: Defining the "shape" of code and why that's useful during code review
 
 Code review is changing, and for many teams it already has. I wrote about it
