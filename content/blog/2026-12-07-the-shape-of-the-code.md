@@ -135,8 +135,11 @@ pyramid, aimed at maintaining high code quality with less human review time.
 
 <img src="/images/code-review-pyramid.svg" alt="A pyramid showing foundations at the bottom, followed by CI and automation, AI review, and code shape at the top" style="display: block; width: 560px; max-width: 80%; margin: 1.5em auto;">
 
-Engineering foundations and automation establish the patterns code should
-follow. AI review validates the implementation, while humans focus on code shape.
+Engineering foundations and CI automation and other tools establish and uphold
+the ideal code patterns. AI review validates the implementation, while humans
+focus on code shape. Time will tell how long this holds up, but at least for now
+the code review burden is significantly lighter without giving in too much on
+hard-to-undo quality issues.
 
 [March]: {filename}2026-03-20-review-your-own-ai-generated-code.md
 [state]: {filename}2025-06-02-art-of-the-state.md
