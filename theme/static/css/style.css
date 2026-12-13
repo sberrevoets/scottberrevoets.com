@@ -340,25 +340,6 @@ p.about-intro {
     padding-top: 1.2rem;
 }
 
-.home-hero {
-    display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
-    gap: 2rem;
-    align-items: start;
-    margin-bottom: 2rem;
-}
-
-.home-identity {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.home-intro {
-    padding-top: 0.3rem;
-    max-width: 40rem;
-}
-
 .card-grid {
     display: grid;
     gap: 1rem;
@@ -448,7 +429,6 @@ p.about-intro {
     overflow: hidden;
     min-height: calc(1.35em * 2);
 }
-
 
 .blog-meta {
     font-size: 0.85rem;
@@ -552,14 +532,6 @@ p.about-intro {
         grid-template-columns: 1fr;
     }
 
-    .home-hero {
-        grid-template-columns: 1fr;
-    }
-
-    .home-identity {
-        align-items: center;
-    }
-
     .profile-photo {
         display: block;
         margin: 0 auto;
@@ -579,10 +551,6 @@ p.about-intro {
 @media (min-width: 501px) and (max-width: 850px) {
     .featured-list {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .home-hero {
-        grid-template-columns: 180px minmax(0, 1fr);
     }
 
 }

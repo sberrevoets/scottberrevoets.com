@@ -1,39 +1,10 @@
 {% extends "base.html" %}
 {% set page_title = "Blog - " ~ SITENAME %}
 {% set meta_description = "Posts about long-lived software systems, including architecture, migrations, testing culture, technical debt, and engineering judgment." %}
-{% macro render_featured_post(post, siteurl) -%}
-    {% set post_blurb = post.carddescription or post.description or post.summary %}
-    {% set post_blurb_text = post_blurb|replace('<p>', '')|replace('</p>', '')|replace('\n', ' ')|trim %}
-    <article class="featured-item">
-        <a class="card link-card featured-card" href="{{ siteurl }}/{{ post.url }}"{% if post_blurb_text %} title="{{ post_blurb_text|escape }}"{% endif %}>
-            <h3 class="featured-title">
-                {{ post.title }}
-            </h3>
-            {% if post_blurb_text %}
-                <p class="featured-blurb">{{ post_blurb_text|escape }}</p>
-            {% endif %}
-        </a>
-    </article>
-{%- endmacro %}
 {% block title %}{{ page_title }}{% endblock %}
 {% block content %}
 
 <div class="page-content writing-page">
-    {% set blog_posts = dates|rejectattr("category.slug", "equalto", "til")|list %}
-    <section class="featured-section">
-        <h2>Recommended Posts</h2>
-        <div class="card-grid featured-list">
-            {% for slug in FEATURED_POSTS %}
-                {% for post in blog_posts %}
-                    {% set post_slug = post.url.rstrip('/').split('/')[-1] %}
-                    {% if post_slug == slug %}
-                        {{ render_featured_post(post, SITEURL) }}
-                    {% endif %}
-                {% endfor %}
-            {% endfor %}
-        </div>
-    </section>
-
     {% for post in dates %}
         {% if loop.index == 1 or post.date.year != dates[loop.index0 - 1].date.year %}
             {% if loop.index != 1 %}

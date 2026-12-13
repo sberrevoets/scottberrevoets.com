@@ -1,7 +1,10 @@
 {% extends "base.html" %}
+{% from "includes/featured_posts.html" import render_featured_posts %}
 {% block title %}{{ SITENAME }}{% endblock %}
 {% block content %}
-    <div class='page-content home-page'>
-        <div>{{ page.content }}</div>
+    <div class="page-content home-page">
+        {{ page.content }}
+        {% set blog_posts = dates|rejectattr("category.slug", "equalto", "til")|list %}
+        {{ render_featured_posts(blog_posts, FEATURED_POSTS, SITEURL) }}
     </div>
 {% endblock %}
