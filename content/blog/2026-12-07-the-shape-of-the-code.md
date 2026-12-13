@@ -4,14 +4,15 @@ Category: Architecture & Infrastructure
 Description: Defining the "shape" of code and why that's useful during code review
 
 Code review is changing, and for many teams it already has. I wrote about it
-back in [March], and that prediction came true for the mobile teams at Speak, who
-now mostly rely on self-review and AI review to merge code. Although it's great
-to no longer depend on others to merge code, it also made _me_ the bottleneck in
-reviewing my own code. A new problem that needs solving.
+back in [March], and that prediction came true for the mobile teams at Speak,
+who now mostly rely on self-review and AI review to merge code. Although it's
+great to no longer depend on others to merge code, it also made _me_ the
+bottleneck in reviewing my own code. A new problem that needs solving.
 
 Across the industry, people responded in different ways to the increase in
 code review burden (regardless of code review policy), ranging from not
 reviewing code at all anymore to making code review a primary responsibility.
+
 The approach that resonated most with me was one that I recently saw described
 as reviewing the "shape of the code." I hadn't heard of the term before, but
 it was something I had already found myself gravitating to while reviewing
@@ -31,11 +32,12 @@ actually implements the ideas above. With AI, this implementation is easy to
 write and verify. If somehow it isn't easy, there's a good chance the problem
 doesn't lie in the implementation itself, but in the code shape layer above it.
 
-The syntax layer tends to be more "objective": not much variation or creativity goes
-into writing or generating the implementation. The opposite is true for the code
-shape layer. All the elements that make up code shape come with tradeoffs: what
-classes have which responsibilities, how much API surface is exposed to clients,
-the quality and usefulness of abstractions, choosing which dependencies to use.
+The syntax layer tends to be more "objective": not much variation or creativity
+goes into writing or generating the implementation. The opposite is true for the
+code shape layer. All the elements that make up code shape come with tradeoffs:
+what classes have which responsibilities, how much API surface is exposed to
+clients, the quality and usefulness of abstractions, choosing which dependencies
+to use.
 
 Using proper judgment here is more important than ever because going down the
 wrong path means potentially a lot of code will be written with a compromised
@@ -107,10 +109,11 @@ the codebase, and what packages depend on this one (if any).
 
 Then I look at anything that's declared public and whether that fits my
 expectations and intuition. If not I propose simpler solutions, better naming,
-or sometimes going back to the drawing board. This part of the review usually
-takes the longest as that's where I often build my understanding of the new
-thing. (Ideally this happens well before a code review comes through, but that
-happens increasingly less...)
+or sometimes going back to the drawing board.
+
+This part of the review usually takes the longest as that's where I often build
+my understanding of the new thing. Ideally this happens well before a code
+review comes through, but that happens increasingly less...
 
 Anything with a complicated name gets a little more scrutiny at the class level.
 Linter disables do too as they are explicit declarations of where this code
