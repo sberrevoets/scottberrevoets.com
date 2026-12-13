@@ -3,6 +3,7 @@ Category: Architecture & Infrastructure
 Tags: Technology Adoption, Technical Debt
 Date: 2022-07-15
 Description: Details on how we evaluate whether to add new third-party libraries
+CardDescription: Hidden and surprising risks associated with integrating third-party libraries
 _What better way to end the week than with a hot take?_
 
 In my 8 years at Lyft, product managers or engineers have often wanted to add

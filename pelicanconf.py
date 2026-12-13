@@ -9,10 +9,10 @@ SITEURL = "https://scottberrevoets.com"
 SITE_DESCRIPTION = "Scott Berrevoets is a software engineer working on long-lived software systems, especially around architecture, developer experience, and platform engineering."
 FEATURED_POSTS = [
     "the-foundations-of-a-mobile-platform",
+    "the-shape-of-the-code",
     "review-your-own-ai-generated-code",
-    "migration-strategies-in-large-codebases",
-    "human-factors-in-choosing-technologies",
-    "shifting-the-testing-culture-motivation",
+    "third-party-libraries-are-no-party-at-all",
+    "art-of-the-state",
     "flywheel-of-tech-debt",
 ]
 JINJA_GLOBALS = {"FEATURED_POSTS": FEATURED_POSTS}
