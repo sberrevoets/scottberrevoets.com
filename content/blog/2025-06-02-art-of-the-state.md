@@ -2,7 +2,7 @@ Title: Art of the state
 Category: Architecture & Infrastructure
 Tags: Architecture, Testing
 Date: 2025-06-02
-Description: Best practices in defining better state and data models
+Description: Tips for writing state and data models that are easier to work with
 
 `@State` plays a prominent role in any SwiftUI app, and for good reason: app
 state is what ultimately drives the UI and how the user interacts with your app.

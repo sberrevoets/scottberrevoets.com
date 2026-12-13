@@ -2,7 +2,7 @@ Title: Why big companies are bad platform citizens
 Category: Engineering Culture
 Tags: Technology Adoption, Engineering Culture, Technical Debt
 Date: 2026-10-05
-Description: Why large companies are slow or refusing to adopt platform features
+Description: Why it often takes big companies so long to adopt platform capabilities
 
 In the fall, when Apple releases new iPhones and major iOS versions, small/indie
 developers take a lot of pride in being ready for this new tech on day 1. They

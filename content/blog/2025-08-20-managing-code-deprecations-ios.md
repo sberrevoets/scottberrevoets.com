@@ -2,7 +2,7 @@ Title: Managing code deprecations on iOS
 Category: Architecture & Infrastructure
 Tags: Technical Debt, Platform Engineering
 Date: 2025-08-20
-Description: Explanation of the problems with internal and external code deprecations
+Description: Effective strategies for deprecating code in an iOS codebase
 
 A great manager I once worked with had been at Google for a while and poked fun
 at an aspect of its engineering culture: any given service was either deprecated

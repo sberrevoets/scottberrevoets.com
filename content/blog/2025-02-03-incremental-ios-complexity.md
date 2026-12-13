@@ -2,7 +2,7 @@ Title: Incremental complexity in iOS development
 Category: Engineering Culture
 Tags: Platform Engineering, Developer Experience, Engineering Culture
 Date: 2025-02-03
-Description: A suggestion for redefining what it means to be a senior iOS developer
+Description: How iOS has grown over the years and why it's impossible to keep up with everything
 
 I wrote my first app, a map to navigate my college campus, in the winter of
 2011, on iOS 4.x and with Xcode 4.x. There were 25 frameworks, iOS 7 hadn't been
