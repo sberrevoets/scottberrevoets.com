@@ -243,6 +243,67 @@ p.headline {
     margin-bottom: 1em;
 }
 
+img.about-photo {
+    display: block;
+    width: 126px;
+    height: 126px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 1.5rem auto .8rem;
+}
+
+p.about-greeting {
+    text-align: center;
+    font: 400 1.8em/1.25 Georgia, "Times New Roman", serif;
+    margin: 0 auto .8rem;
+}
+
+p.about-intro {
+    margin: 0 0 1rem;
+}
+
+.about-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 680px;
+    margin: 1.5rem auto 2rem;
+}
+
+.about-gallery figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.about-gallery-photo {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    background-repeat: no-repeat;
+}
+
+.about-gallery-photo--run {
+    background-image: url("../../images/about-running.png");
+    background-position: center center;
+    background-size: cover;
+}
+.about-gallery-photo--flight {
+    background-image: url("../../images/about-flight.png");
+    background-position: center center;
+    background-size: cover;
+}
+.about-gallery-photo--ski {
+    background-image: url("../../images/about-ski.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+@media only screen and (max-width: 500px) {
+    .about-gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: .5rem;
+    }
+}
+
 @media (prefers-color-scheme: dark) {
     div.article-content, div.page-content {
         line-height: 1.75em;
