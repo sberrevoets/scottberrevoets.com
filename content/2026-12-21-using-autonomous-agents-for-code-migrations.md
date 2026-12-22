@@ -115,8 +115,8 @@ This is where the loop/automation starts.
 
 Now the agent is working autonomously. It submits PRs one after another as a
 piece of the migration is done and verified with tests. I told the agent to make
-sure all PRs would get auto-approval, so they're ready to merge as soon as I
-give the OK.
+sure all PRs would get automatic code review approval[^1], so they're ready to
+merge as soon as I give the OK.
 
 Initially I would still review them all and merge them as they came in. Later
 this changed to me finding moments throughout my day to bulk-merge them.
@@ -141,14 +141,17 @@ nice progress update: "I merged 34 PRs overnight under your automerge criteria
 and have 8 that need your review. 18 other tickets got unblocked and 9 are
 ready to be picked up. After that we need to make some architectural decisions."
 
-
-
 The Slack integration let me unblock the agent while I was in meetings,
 commuting, or just out and about. The progress the bot could make by me
 unblocking it regularly was incredible.
 
+It also enabled me to do a subset of `hard` tickets locally so I could plan them
+in a bit more detail, be a little more involved in the design decisions, and
+generally go through them a bit faster with a more powerful machine.
+
 The full migration took about 4 weeks, and took maybe 20% of my time in
-prompting, reviewing, and planning/designing.
+prompting, reviewing, and planning/designing. The rest of the time I spent on
+other projects.
 
 ## Parallel migrations
 
@@ -168,5 +171,12 @@ The bot removed all 85 XIB files and 77 storyboard scenes in just three weeks
 time. Four years ago I wrote how to [perform migrations at scale], but AI
 completely changes the approach, feasibility, and timeline.
 
+
+[^1]: We have a code review system set up similar to what I described in
+[Review your own AI-generated code], which enabled me to move quickly without
+being bottlenecked by human code review.
+
+
 [Devin Bots]: https://devin.ai/bots
 [perform migrations at scale]: {filename}2022-11-15-large-codebase-migrations.md
+[Review your own AI-generated code]: {filename}2026-03-20-review-your-own-ai-generated-code.md
