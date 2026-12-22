@@ -12,5 +12,5 @@
   <line x1="192" y1="492" x2="1120" y2="492" stroke="#dededb" stroke-width="2"/>
   <image x="192" y="517" width="30" height="30" href="https://scottberrevoets.com/theme/images/favicon.png" xlink:href="https://scottberrevoets.com/theme/images/favicon.png"/>
   <text x="236" y="540" fill="#323232" font-family="sans-serif" font-size="20" font-weight="600">Scott Berrevoets</text>
-  <text x="435" y="540" fill="#747474" font-family="sans-serif" font-size="18">scottberrevoets.com</text>
+  <text x="485" y="540" fill="#747474" font-family="sans-serif" font-size="18">scottberrevoets.com</text>
 </svg>
