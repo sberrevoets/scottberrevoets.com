@@ -3,6 +3,7 @@ URL:
 Save_as: index.html
 Template: home
 Description: Scott Berrevoets is a software engineer working on mobile platform teams
+Subtitle: Software engineer in San Francisco, CA
 
 👋 I'm **Scott**, a software engineer based in San Francisco. I primarily work
 on mobile platforms, especially architecture, observability, and developer/agent

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Graph image options</title>
+  <style>
+    :root { color-scheme: light dark; --ink:#323232; --paper:#fafaf8; --blue:#0a3966; --muted:#777; --line:#dededb; --panel:#fff; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#d2cfca; --paper:#242424; --blue:#5f92c8; --muted:#aaa; --line:#484848; --panel:#2b2b2b; } }
+    * { box-sizing:border-box; }
+    body { margin:0 auto; max-width:1260px; padding:2rem 1.25rem 4rem; color:var(--ink); background:var(--paper); font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    h1 { margin:0 0 .35rem; font-size:2rem; line-height:1.2; }
+    .intro { margin:0 0 2rem; color:var(--muted); max-width:760px; }
+    .option { margin:2.5rem 0 3rem; }
+    .option h2 { margin:0; font-size:1.25rem; }
+    .option p { margin:.25rem 0 1rem; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr)); gap:1rem; }
+    figure { min-width:0; margin:0; padding:.75rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+    figure svg { display:block; width:100%; height:auto; border-radius:4px; }
+    figcaption { padding:.6rem .15rem .1rem; color:var(--muted); font-size:.82rem; }
+    code { color:var(--blue); }
+  </style>
+</head>
+<body>
+  <h1>Open Graph image directions</h1>
+  <p class="intro">Five simple SVG systems, previewed at the 1200 × 630 share-card ratio. Each uses the site’s warm paper, charcoal text, deep blue accent, and system sans-serif. The examples cover the home page, About, a long article title, and a TIL.</p>
+  <main id="options"></main>
+  <script>
+    const pages = [
+      { type: "HOME", title: "Scott Berrevoets", detail: "Software engineer · San Francisco" },
+      { type: "ABOUT", title: "About Scott", detail: "The path from iOS to platform engineering" },
+      { type: "ARTICLE · ARCHITECTURE & INFRASTRUCTURE", title: "The foundations of a mobile platform", detail: "Architecture, tooling, and systems that help teams build." },
+      { type: "TIL", title: "Swift’s Optional has a take() function", detail: "A small Swift discovery" }
+    ];
+    const directions = [
+      { id:"quiet", name:"1 · Quiet typography", note:"A small blue rule, generous space, and a clear title. The simplest option to maintain across all content types." },
+      { id:"frame", name:"2 · Framed title", note:"A fine inset frame and a compact category label add a little structure while keeping the title central." },
+      { id:"panel-a", name:"3 · Built from layers", note:"A fuller blue panel uses a few offset blocks as a quiet nod to systems and architecture. The text is grouped more tightly." },
+      { id:"panel-b", name:"4 · Rounded cutout", note:"A pale blue panel with one large cropped circle gives the card a softer, more personal shape." },
+      { id:"panel-c", name:"5 · Blue edge and rule", note:"A narrow blue edge, strong title, and short accent rule add structure without adding another graphic motif." },
+      { id:"panel-d", name:"6 · Blue field", note:"The same composition with the main and sidebar colors reversed." }
+    ];
+    const NS = "http://www.w3.org/2000/svg";
+    function el(tag, attrs={}, text) {
+      const node = document.createElementNS(NS, tag);
+      for (const [key,value] of Object.entries(attrs)) node.setAttribute(key, value);
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+    function addTitle(svg, page, x, y, maxChars, color="#323232") {
+      const words=page.title.split(" "), lines=[]; let line="";
+      for (const word of words) {
+        const next=line ? `${line} ${word}` : word;
+        if (line && next.length>maxChars) { lines.push(line); line=word; } else line=next;
+      }
+      if (line) lines.push(line);
+      const title=el("text", { x, y, fill:color, "font-size":lines.length>1?57:page.title.length>34?60:76, "font-weight":700, "letter-spacing":-2 });
+      lines.forEach((value,index)=>title.append(el("tspan", { x, dy:index===0?0:68 }, value)));
+      svg.append(title);
+      return y+(lines.length-1)*68;
+    }
+    function addFooter(svg, x, dark=false) {
+      const line=dark?"#ffffff55":"#dededb";
+      const name=dark?"#fafaf8":"#323232";
+      const url=dark?"#d5dfeb":"#747474";
+      svg.append(el("line", { x1:x, y1:492, x2:1120, y2:492, stroke:line, "stroke-width":2 }));
+      svg.append(el("image", { x, y:517, width:30, height:30, href:"../theme/static/images/favicon.png" }));
+      svg.append(el("text", { x:x+44, y:540, fill:name, "font-size":20, "font-weight":600 }, "Scott Berrevoets"));
+      svg.append(el("text", { x:x+242, y:540, fill:url, "font-size":18 }, "scottberrevoets.com"));
+    }
+    function card(page, style) {
+      const s = el("svg", { viewBox:"0 0 1200 630", role:"img", "aria-label":`${style.name}: ${page.title}` });
+      const paper="#fafaf8", blue="#0a3966", ink="#323232", muted="#747474";
+      s.append(el("rect", { width:1200, height:630, fill:paper }));
+      if (style.id === "quiet") {
+        s.append(el("rect", { x:76, y:78, width:7, height:474, rx:3.5, fill:blue }));
+        s.append(el("text", { x:116, y:150, fill:blue, "font-size":22, "font-weight":700, "letter-spacing":3 }, page.type));
+        addTitle(s,page,116,300,28);
+        s.append(el("text", { x:116, y:416, fill:muted, "font-size":27 }, page.detail));
+        addFooter(s,116);
+      }
+      if (style.id === "frame") {
+        s.append(el("rect", { x:40, y:40, width:1120, height:550, rx:4, fill:"none", stroke:"#d9d9d5", "stroke-width":2 }));
+        s.append(el("rect", { x:84, y:103, width:58, height:5, fill:blue }));
+        s.append(el("text", { x:84, y:151, fill:blue, "font-size":20, "font-weight":700, "letter-spacing":3 }, page.type));
+        addTitle(s,page,84,300,30);
+        s.append(el("text", { x:84, y:416, fill:muted, "font-size":27 }, page.detail));
+        addFooter(s,84);
+      }
+      if (style.id === "panel-a") {
+        s.append(el("rect", { width:230, height:630, fill:blue }));
+        s.append(el("rect", { x:55, y:123, width:112, height:112, rx:4, fill:"#ffffff16", stroke:"#ffffff70", "stroke-width":2 }));
+        s.append(el("rect", { x:82, y:150, width:112, height:112, rx:4, fill:"#ffffff0b", stroke:"#ffffff50", "stroke-width":2 }));
+        s.append(el("rect", { x:109, y:177, width:66, height:66, rx:3, fill:"none", stroke:"#ffffff85", "stroke-width":2 }));
+        s.append(el("text", { x:56, y:556, fill:"#ffffffb5", "font-size":18, "letter-spacing":2 }, "IDEAS · SYSTEMS · PRACTICE"));
+        s.append(el("text", { x:282, y:150, fill:blue, "font-size":20, "font-weight":700, "letter-spacing":3 }, page.type));
+        const titleY=addTitle(s,page,282,276,25);
+        s.append(el("text", { x:282, y:titleY+62, fill:muted, "font-size":27 }, page.detail));
+        addFooter(s,282);
+      }
+      if (style.id === "panel-b") {
+        s.append(el("rect", { width:250, height:630, fill:"#e7edf2" }));
+        s.append(el("circle", { cx:36, cy:324, r:164, fill:blue }));
+        s.append(el("circle", { cx:36, cy:324, r:120, fill:"none", stroke:"#ffffff55", "stroke-width":2 }));
+        s.append(el("text", { x:298, y:150, fill:blue, "font-size":20, "font-weight":700, "letter-spacing":3 }, page.type));
+        const titleY=addTitle(s,page,298,276,23);
+        s.append(el("text", { x:298, y:titleY+62, fill:muted, "font-size":27 }, page.detail));
+        addFooter(s,298);
+      }
+      if (style.id === "panel-c" || style.id === "panel-d") {
+        const inverted=style.id === "panel-d";
+        const field=inverted?blue:paper, side=inverted?paper:blue;
+        const mainText=inverted?paper:ink, secondaryText=inverted?"#d5dfeb":muted;
+        s.append(el("rect", { width:1200, height:630, fill:field }));
+        s.append(el("path", { d:"M910 0 H1200 V248 C1088 214 1002 132 910 0Z", fill:inverted?paper:blue, opacity:"0.045" }));
+        s.append(el("rect", { width:130, height:630, fill:side }));
+        s.append(el("rect", { x:130, width:14, height:630, fill:inverted?"#5f92c8":"#e7edf2" }));
+        s.append(el("rect", { x:28, y:253, width:74, height:25, rx:2, fill:inverted?"#0a396630":"#ffffff30" }));
+        s.append(el("rect", { x:42, y:292, width:74, height:25, rx:2, fill:inverted?"#0a396655":"#ffffff55" }));
+        s.append(el("rect", { x:56, y:331, width:46, height:25, rx:2, fill:inverted?"#0a396685":"#ffffff85" }));
+        s.append(el("rect", { x:192, y:132, width:86, height:5, fill:inverted?paper:blue }));
+        const isLandingPage=page.type === "HOME" || page.type === "ABOUT";
+        const titleY=addTitle(s,page,192,isLandingPage?300:238,27,mainText);
+        const subtitleY=titleY+72;
+        s.append(el("text", { x:192, y:subtitleY, fill:secondaryText, "font-size":30 }, page.detail));
+        addFooter(s,192,inverted);
+      }
+      return s;
+    }
+    const root = document.querySelector("#options");
+    for (const style of directions) {
+      const section = document.createElement("section"); section.className="option";
+      const h = document.createElement("h2"); h.textContent=style.name; section.append(h);
+      const p = document.createElement("p"); p.textContent=style.note; section.append(p);
+      const grid = document.createElement("div"); grid.className="grid";
+      for (const page of pages) {
+        const figure=document.createElement("figure"); figure.append(card(page,style));
+        const caption=document.createElement("figcaption"); caption.textContent=page.type.toLowerCase(); figure.append(caption); grid.append(figure);
+      }
+      section.append(grid); root.append(section);
+    }
+  </script>
+</body>
+</html>

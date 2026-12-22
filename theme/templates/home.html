@@ -1,5 +1,8 @@
 {% extends "base.html" %}
 {% from "includes/featured_posts.html" import render_featured_posts %}
+{% set card_title = SITENAME %}
+{% set card_subtitle = page.subtitle or page.description or "" %}
+{% block og_image_source %}<template id="og-image-source">{% include "includes/opengraph_image.svg" %}</template>{% endblock %}
 {% block title %}{{ SITENAME }}{% endblock %}
 {% block content %}
     <div class="page-content home-page">

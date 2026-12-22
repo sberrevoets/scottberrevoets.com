@@ -89,6 +89,7 @@ PLUGINS = [
     "markdown_output",
     "blog_feeds",
     "code_blocks",
+    "opengraph_images",
 ]
 READTIME_WPM = 200
 

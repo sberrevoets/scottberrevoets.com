@@ -2,7 +2,7 @@ Title: Scaling my git/tmux workflows for AI agents
 Category: Developer Tools
 Tags: Developer Experience
 Date: 2026-02-17
-Description: How I built a CLI tool around git worktrees and tmux to run multiple AI coding agents in parallel.
+Description: Building a CLI tool to use worktrees and tmux to run agents in parallel
 
 After I started to ramp up on agentic coding, I found my workflow lagging behind
 how I ended up working. Previously I would clone my project's repo twice and

@@ -1,5 +1,5 @@
 {% macro render_featured_post(post, siteurl) -%}
-    {% set post_blurb = post.carddescription or post.description or post.summary %}
+    {% set post_blurb = post.subtitle or post.description or post.summary %}
     {% set post_blurb_text = post_blurb|replace('<p>', '')|replace('</p>', '')|replace('\n', ' ')|trim %}
     <article class="featured-item">
         <a class="card link-card featured-card" href="{{ siteurl }}/{{ post.url }}"{% if post_blurb_text %} title="{{ post_blurb_text|escape }}"{% endif %}>

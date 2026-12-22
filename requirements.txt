@@ -1,3 +1,4 @@
 Markdown==3.10.2
 pelican-readtime==0.2.1
 pelican==4.11.0
+CairoSVG>=2.7,<3

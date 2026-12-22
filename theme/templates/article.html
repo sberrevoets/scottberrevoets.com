@@ -1,7 +1,10 @@
 {% extends "base.html" %}
 {% set is_til = article.category.slug == "til" %}
+{% set card_title = ("TIL: " ~ article.title) if is_til else article.title %}
+{% set card_subtitle = "" if is_til else (article.subtitle or article.description or "") %}
 {% block head %}
   {{ super() }}
+  {% block og_image_source %}<template id="og-image-source">{% include "includes/opengraph_image.svg" %}</template>{% endblock %}
   {% if RELATIVE_URLS %}
     <link rel="alternate" type="text/markdown" href="/{{ article.save_as|replace('/index.html', '.md') }}" />
   {% else %}

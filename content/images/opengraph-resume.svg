@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fafaf8"/>
+  <path d="M910 0 H1200 V248 C1088 214 1002 132 910 0Z" fill="#0a3966" opacity="0.035"/>
+  <rect width="130" height="630" fill="#0a3966"/>
+  <rect x="130" width="14" height="630" fill="#e7edf2"/>
+  <rect x="28" y="253" width="74" height="25" rx="2" fill="#fff" opacity="0.19"/>
+  <rect x="42" y="292" width="74" height="25" rx="2" fill="#fff" opacity="0.33"/>
+  <rect x="56" y="331" width="46" height="25" rx="2" fill="#fff" opacity="0.52"/>
+  <rect x="192" y="132" width="86" height="5" fill="#0a3966"/>
+  <text x="192" y="332" fill="#323232" font-family="sans-serif" font-size="76" font-weight="700" letter-spacing="-2">Resume</text>
+  <text x="192" y="404" fill="#747474" font-family="sans-serif" font-size="28">Professional experience and selected work</text>
+  <line x1="192" y1="492" x2="1120" y2="492" stroke="#dededb" stroke-width="2"/>
+  <image x="192" y="517" width="30" height="30" href="https://scottberrevoets.com/theme/images/favicon.png" xlink:href="https://scottberrevoets.com/theme/images/favicon.png"/>
+  <text x="236" y="540" fill="#323232" font-family="sans-serif" font-size="20" font-weight="600">Scott Berrevoets</text>
+  <text x="435" y="540" fill="#747474" font-family="sans-serif" font-size="18">scottberrevoets.com</text>
+</svg>

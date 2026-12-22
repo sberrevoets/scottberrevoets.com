@@ -1,4 +1,7 @@
 {% extends "base.html" %}
+{% set card_title = taxonomy.name %}
+{% set card_subtitle = "Short notes and things I learned" if taxonomy.name == "TIL" else ("Posts in this category" if category else "Posts about this topic") %}
+{% block og_image_source %}<template id="og-image-source">{% include "includes/opengraph_image.svg" %}</template>{% endblock %}
 {% block title %}{{ taxonomy.name }} - {{ SITENAME }}{% endblock %}
 {% block content %}
 <div class="page-content">

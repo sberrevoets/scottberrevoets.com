@@ -2,7 +2,7 @@ Title: Shifting the testing culture: Infrastructure
 Category: Architecture & Infrastructure
 Tags: Testing, Architecture, Developer Experience
 Date: 2024-11-19
-Description: Infrastructure changes we made to optimize the ergonomics and developer experience of writing tests.
+Description: Infrastructure changes that made writing tests easier for engineers.
 
 !!! note
     This is the second post in a series on shifting our testing culture.

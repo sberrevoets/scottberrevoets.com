@@ -1,4 +1,7 @@
 {% extends "base.html" %}
+{% set card_title = page.title %}
+{% set card_subtitle = page.subtitle or page.description or "" %}
+{% block og_image_source %}<template id="og-image-source">{% include "includes/opengraph_image.svg" %}</template>{% endblock %}
 {% block indextitle %}{% endblock %}
 {% block title %}{{ page.title }} - {{ SITENAME }}{% endblock %}
 {% block content %}

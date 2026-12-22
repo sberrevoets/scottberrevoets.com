@@ -1,5 +1,6 @@
 Title: About
 Description: About Scott Berrevoets, including his background in mobile infrastructure, architecture, developer experience, and platform engineering.
+Subtitle: A bit more depth on my background, career, and interests.
 
 ![Scott Berrevoets]({static}/images/me.jpg){.about-photo}
 

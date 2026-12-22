@@ -1,6 +1,10 @@
 {% extends "base.html" %}
 {% set page_title = "Blog - " ~ SITENAME %}
 {% set meta_description = "Posts about long-lived software systems, including architecture, migrations, testing culture, technical debt, and engineering judgment." %}
+{% set subtitle = "Things I've learned and experienced over the years and wanted to write down" %}
+{% set card_title = "Blog" %}
+{% set card_subtitle = subtitle %}
+{% block og_image_source %}<template id="og-image-source">{% include "includes/opengraph_image.svg" %}</template>{% endblock %}
 {% block title %}{{ page_title }}{% endblock %}
 {% block content %}
 

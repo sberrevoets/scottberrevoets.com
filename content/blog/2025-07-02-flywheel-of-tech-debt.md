@@ -3,7 +3,7 @@ Category: Architecture & Infrastructure
 Tags: Technical Debt, Architecture, Platform Engineering
 Date: 2025-07-02
 Description: Explanation of why tech debt in infrastructure is much more risky than further downstream
-CardDescription: Why tech debt in shared infrastructure compounds faster than expected
+Subtitle: Why tech debt in shared infrastructure compounds faster than expected
 
 Tech debt is often compared to financial debt, in that you're borrowing
 development time now to pay it off with more development time later. When

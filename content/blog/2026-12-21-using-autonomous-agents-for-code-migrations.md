@@ -1,5 +1,6 @@
 Title: Using autonomous agents for code migrations
 Date: 2026-12-21
+Category: Architecture & Infrastructure
 Description: How I use cloud agents to perform large code migrations
 Tags: Developer Experience, Technical Debt, Engineering Culture
 

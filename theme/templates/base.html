@@ -53,6 +53,7 @@
         <meta property="og:site_name" content="{{ SITENAME }}" />
         <meta property="og:title" content="{{ page_title|striptags|escape }}" />
         <meta property="og:description" content="{{ meta_description|striptags|escape }}" />
+        {% block og_image_source %}{% endblock %}
         {% if canonical_url is defined %}
         <meta property="og:url" content="{{ canonical_url }}" />
         {% endif %}

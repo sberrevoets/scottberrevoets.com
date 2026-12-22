@@ -2,7 +2,7 @@ Title: How GitHub handles Git LFS
 Category: Developer Tools
 Tags: Testing, Developer Experience
 Date: 2026-07-01
-Description: Notes from looking at Git LFS for snapshot test artifacts and learning how GitHub stores, bills, downloads, and removes LFS objects.
+Description: How GitHub stores, downloads, and bills for Git LFS objects.
 
 Snapshot tests have become an increasingly popular tool for mobile
 teams to verify UI changes, but one question all teams run into is: where
